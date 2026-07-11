@@ -1,2 +1,2 @@
 # js_project
-initial commit
+This is my first Javscript Project(Tic-Tae-Toe Game)
